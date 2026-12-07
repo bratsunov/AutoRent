@@ -1,0 +1,52 @@
+PASS reject incorrect password
+PASS client login
+PASS daily price
+PASS weekly price
+PASS reject empty period
+PASS client cannot add car
+PASS client cannot export database
+PASS create rental
+PASS reject overlapping reservation
+PASS client cannot issue car
+PASS register second client
+PASS reject duplicate login
+PASS isolate client rentals
+PASS deny other client cancellation
+PASS admin login
+PASS issue car
+PASS observer updates car status
+PASS reject future return
+PASS return car
+PASS observer releases car
+PASS reject repeated return
+PASS income includes completed rental
+PASS preserve car with rental history
+PASS admin adds car
+PASS admin deletes unused car
+PASS brand search
+PASS client and date search
+PASS export JSON
+PASS import JSON round trip
+PASS load overdue fixture
+PASS return overdue rental
+PASS two-day fine equals 10000
+PASS income includes fine
+PASS reject broken reference
+PASS failed import preserves state
+PASS reject malformed JSON
+PASS restore persisted rentals
+PASS restore fine
+PASS client directory is admin-only
+PASS client cannot book on behalf of another account
+PASS admin client selector lists registered clients
+PASS reject admin order without client
+PASS admin books for a registered client
+PASS adjacent bookings accepted for the same car
+PASS admin bookings appear in the recipient account
+PASS admin can export delegated bookings
+PASS reject two active issues even with disjoint planned dates
+PASS load the desktop QML interface
+PASS admin client selector renders two registered clients
+PASS client selector displays the selected account
+PASS QML booking action assigns the selected registered client
+TOTAL 51; FAILED 0
